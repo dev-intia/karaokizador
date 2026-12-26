@@ -1,0 +1,4 @@
+# analizar-cancion (tempo, tono y acordes)
+librosa
+# letra-sincronizada --transcribir (letra con Whisper)
+stable-ts

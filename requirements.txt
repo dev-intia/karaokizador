@@ -1,0 +1,7 @@
+# Lo necesario para separar pistas, letra de LRCLIB, vídeo de karaoke, cambio de tono y PDF.
+# Además hace falta ffmpeg (ver docs/instalacion.md).
+yt-dlp[default]
+demucs
+soundfile
+numpy
+reportlab
