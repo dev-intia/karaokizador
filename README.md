@@ -89,3 +89,7 @@ Las canciones y sus letras tienen derechos de autor. Estas herramientas son para
 ## Programas en los que se apoya
 
 [yt-dlp](https://github.com/yt-dlp/yt-dlp) (descarga), [Demucs](https://github.com/adefossez/demucs) (separación de pistas), [ffmpeg](https://ffmpeg.org) con Rubber Band (audio, vídeo y cambio de tono), [LRCLIB](https://lrclib.net) (letras sincronizadas), [stable-ts](https://github.com/jianfch/stable-ts) sobre Whisper (transcripción), [librosa](https://librosa.org) (análisis) y [ReportLab](https://www.reportlab.com) (PDF).
+
+## Licencia
+
+El código y la documentación de este repositorio se publican con licencia [MIT](LICENSE): puedes usarlos, copiarlos y adaptarlos. La licencia cubre solo estas herramientas, no las canciones ni las letras que proceses con ellas.

@@ -2,6 +2,7 @@
   "name": "karaokizador",
   "description": "Skills para estudiar y cantar canciones: separar pistas, letra sincronizada, vídeo de karaoke, cambio de tono, letras en PDF y análisis de acordes.",
   "version": "0.1.0",
+  "license": "MIT",
   "author": { "name": "Devintia" },
   "repository": "https://github.com/dev-intia/karaokizador"
 }
